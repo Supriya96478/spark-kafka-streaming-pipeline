@@ -1,0 +1,14 @@
+kafka:
+  bootstrap_servers: "localhost:9092"
+  topic: "viewing-events"
+  starting_offsets: "latest"
+
+sink:
+  output_path: "output/watch_time"
+  checkpoint_path: "output/_checkpoints/watch_time"
+  format: "parquet"
+
+data_quality:
+  required_columns: ["user_id", "title_id", "event_ts", "watch_seconds"]
+  watch_seconds_min: 0
+  watch_seconds_max: 86400   # a single event can't exceed 24h

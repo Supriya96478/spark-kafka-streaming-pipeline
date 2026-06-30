@@ -1,0 +1,5 @@
+{"user_id": "u-1001", "title_id": "t-501", "event_ts": "2026-01-12T20:14:05Z", "watch_seconds": 1820, "device": "tv", "country": "US"}
+{"user_id": "u-1002", "title_id": "t-501", "event_ts": "2026-01-12T20:18:40Z", "watch_seconds": 95, "device": "mobile", "country": "IN"}
+{"user_id": "u-1001", "title_id": "t-733", "event_ts": "2026-01-12T21:02:11Z", "watch_seconds": 3420, "device": "tv", "country": "US"}
+{"user_id": "u-1003", "title_id": "t-501", "event_ts": "2026-01-12T21:30:00Z", "watch_seconds": 2700, "device": "web", "country": "GB"}
+{"user_id": "u-1002", "title_id": "t-733", "event_ts": "2026-01-12T22:05:52Z", "watch_seconds": 600, "device": "mobile", "country": "IN"}
